@@ -10,4 +10,5 @@ What it will be able to do:
 * I will try to have a slim and fluid SDK API, that is you shouldn't really have to worry too much about custom types. All custom types will have a fluid create function that will allow you to access struct members without having to futz.
 * Renaming will be kept to a minimum so that knowledge of the SDK elsewhere will apply here (which sucks because there are some long names like ItemSortTypeCodeType (I know, right?).
 * I will try to incorporate a lot of error checking for inputs (Validators), with information on what you're doing wrong, or if you're missing a required field. 
+* I have plans to incorporate the Bulk Uploading Facility, so in the end, you may be able to write Requests to a large XML file and then upload it and get some JobId/reference back. This is on the cards because the first user of this SDK has 130,000 Items on eBay (hence the rewrite, other languages are just too slow in a web context).
 
