@@ -4,11 +4,11 @@ While the SDK is still in its pre-alpha state there will be a little chaos, perh
 
 The SDK is meant to have as few dependencies as possible, it is a library, you include it in your program and use its features. 
 
-What it will be able to do:
+## What it will be able to do:
 
-* Make the core requests (AddItems, EndItems, GetMyeBaySelling (With support for all the sublists), GeteBayDetails, GetCategories)
+* Make the core requests (`AddItems`, `EndItems`, `GetMyeBaySelling` (With support for all the sublists), `GeteBayDetails`, `GetCategories`)
 * I will try to have a slim and fluid SDK API, that is you shouldn't really have to worry too much about custom types. All custom types will have a fluid create function that will allow you to access struct members without having to futz.
-* Renaming will be kept to a minimum so that knowledge of the SDK elsewhere will apply here (which sucks because there are some long names like ItemSortTypeCodeType (I know, right?).
+* Renaming will be kept to a minimum so that **knowledge of the SDK elsewhere will apply here** (which sucks because there are some long names like `ItemSortTypeCodeType` (I know, right?).
 * I will try to incorporate a lot of error checking for inputs (Validators), with information on what you're doing wrong, or if you're missing a required field. 
-* I have plans to incorporate the Bulk Uploading Facility, so in the end, you may be able to write Requests to a large XML file and then upload it and get some JobId/reference back. This is on the cards because the first user of this SDK has 130,000 Items on eBay (hence the rewrite, other languages are just too slow in a web context).
+* I have plans to incorporate **the Bulk Uploading Facility**, so in the end, you may be able to write Requests to a large XML file and then upload it and get some JobId/reference back. This is in the cards because the first user of this SDK has 130,000 Items on eBay (hence the rewrite, other languages are just too slow in a web context).
 
