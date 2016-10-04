@@ -6,7 +6,7 @@ I chose to use YAML (wrongly, but what is done is done) for the configuration. Y
 DevID: "1234567"
 AppID: "777777"
 CertID: "8asd8890"
-CompatLevel: "570"
+CompatLevel: "967"
 SiteID: "3"
 EndPoint: http://ebay.com
 EbayAuthToken: adkfanjsd'fjawoefnaldknadklfnasl;d 
