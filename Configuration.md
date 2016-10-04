@@ -9,7 +9,7 @@ CertID: "8asd8890"
 CompatLevel: "570"
 SiteID: "3"
 EndPoint: http://ebay.com
-EbayAuthToken: adkfanjsd'fjawoefnaldknadklfnasl;d vas'dlvnsdv''asndvnasldvnlsdnvlsak
+EbayAuthToken: adkfanjsd'fjawoefnaldknadklfnasl;d 
 Country: GB
 Currency: GBP
 PayPalEmailAddress: fake@faker.com
