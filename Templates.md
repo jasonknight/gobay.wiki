@@ -21,3 +21,5 @@ Requests are split up into parts, only call specific fields are in a template, t
 %s
 </%sRequest>
 ```
+
+It may be necessary to revisit this template as it is not actually very flexible, because it is passed through `fmt.Sprintf`, which may need to change. Also, I may implement a kind of hook/plugin system where you can provide some text processing functions for each call...We'll see about that...
