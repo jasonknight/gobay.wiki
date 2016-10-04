@@ -5,3 +5,19 @@ With that in mind, I wanted the SDK to also be self-contained. So each XML templ
 The templates are in `text/template` language. All of those rules apply here.
 
 Requests are split up into parts, only call specific fields are in a template, the rest of the standard data is wrapped around it. You can also override the wrapping template with `WrapTemplate.xml`
+
+### WrapTemplate.xml
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<%sRequest xmlns="urn:ebay:apis:eBLBaseComponents">
+	<RequesterCredentials> 
+		<eBayAuthToken>{{ .EbayAuthToken }}</eBayAuthToken> 
+	</RequesterCredentials> 
+	<MessageID>{{ .MessageID }}</MessageID>
+	<Version>{{ .CompatLevel }}</Version>
+	<WarningLevel>{{ .WarningLevel }}</WarningLevel>
+%s
+%s
+%s
+</%sRequest>
+```
